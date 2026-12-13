@@ -47,7 +47,6 @@ cmake --build build
 ./build/journal_app.exe
 
 ## Инструкция (Linux / macOS)
-Bash
 cmake -B build
 cmake --build build
 ./build/journal_app
